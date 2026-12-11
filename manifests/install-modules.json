@@ -1486,9 +1486,11 @@
     {
       "id": "game-development",
       "kind": "skills",
-      "description": "Game-studio workflow: installs Claude Code Game Studios (78 skills, 49 agents) into game projects.",
+      "description": "Game development: Claude Code Game Studios installer (78 skills, 49 agents), reference-to-game (playable game from a visual reference) and UnrealClaude (Unreal Engine 5.7 editor via MCP).",
       "paths": [
         "skills/game-studios",
+        "skills/reference-to-game",
+        "skills/unreal-claude",
         "scripts/game-studios-install.js",
         "scripts/lib/game-studios.js"
       ],

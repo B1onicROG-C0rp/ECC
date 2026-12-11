@@ -143,6 +143,7 @@ skills:
   - react-patterns
   - react-performance
   - react-testing
+  - reference-to-game
   - regex-vs-llm-structured-text
   - repo-scan
   - returns-reverse-logistics
@@ -176,6 +177,7 @@ skills:
   - token-card
   - typescript-patterns
   - unified-memory
+  - unreal-claude
   - verification-loop
   - video-editing
   - videodb

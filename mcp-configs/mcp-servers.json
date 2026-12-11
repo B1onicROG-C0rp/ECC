@@ -208,6 +208,14 @@
         "OPENAI_API_KEY": "YOUR_OPENAI_API_KEY_HERE"
       },
       "description": "AI agent regression testing — snapshot behavior, detect regressions in tool calls and output quality. 8 tools: create_test, run_snapshot, run_check, list_tests, validate_skill, generate_skill_tests, run_skill_test, generate_visual_report. API key optional — deterministic checks (tool diff, output hash) work without it. Install: pip install \"evalview>=0.5,<1\""
+    },
+    "unreal": {
+      "command": "node",
+      "args": ["/ABS/PATH/TO/YourProject/Plugins/UnrealClaude/Resources/mcp-bridge/index.js"],
+      "env": {
+        "UNREAL_MCP_URL": "http://127.0.0.1:3000"
+      },
+      "description": "Unreal Engine 5.7 editor control through the UnrealClaude plugin (bridge: UE5 MCP Server by Natali Caggiano, https://github.com/Natfii/unrealclaude-mcp-bridge, MIT with attribution). The plugin HTTP port has no auth: keep it on localhost."
     }
   },
   "_comments": {

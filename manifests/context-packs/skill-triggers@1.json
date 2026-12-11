@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "skills": 315,
-    "withTriggers": 35
+    "skills": 317,
+    "withTriggers": 37
   },
   "generatedAt": "2026-10-30T00:01:34.569Z",
   "id": "skill-triggers@1",
@@ -10,7 +10,7 @@
     "id": "hand-seeded",
     "source": "manual-curation-pending-regeneration"
   },
-  "registryDigest": "9768cbd36579754f3fc2f592e49cc37dde6891b6a8d42311ef462340df6b31b4",
+  "registryDigest": "32c5abdbf778658f9dd79e4e8948b0f5b7b2759b0dc467a300f4d02dd2d23ff3",
   "schemaVersion": 1,
   "triggers": {
     "skill:agent-runtime-gateway-smoke-test": [
@@ -233,6 +233,14 @@
       "redis rate limiting",
       "cache invalidation"
     ],
+    "skill:reference-to-game": [
+      "make a playable game from this image",
+      "turn this concept art into a game",
+      "build a game from a video reference",
+      "match the art style of my reference in three.js",
+      "game from a sketch or mood board",
+      "keep the visual identity of the reference game art"
+    ],
     "skill:regex-vs-llm-structured-text": [
       "parse invoice",
       "extract receipt data",
@@ -304,6 +312,14 @@
       "bounded concurrency mapper",
       "module boundary exports"
     ],
+    "skill:unreal-claude": [
+      "use claude inside unreal engine editor",
+      "install unrealclaude plugin",
+      "connect claude code to unreal engine via mcp",
+      "edit blueprints with claude",
+      "spawn actors in unreal from claude",
+      "unreal tools say not connected"
+    ],
     "skill:verification-loop": [
       "pre pr checks",
       "verification report",
@@ -312,5 +328,5 @@
       "before creating a pr"
     ]
   },
-  "triggersDigest": "2bb0a7560d2ff7ecf2b30ce25c751d64291003128b4d6eb13b2ccff842194d7f"
+  "triggersDigest": "4caf867376675df3eea6100c035635783f8ad4567b6c81cbc4034b22219b1b5b"
 }
