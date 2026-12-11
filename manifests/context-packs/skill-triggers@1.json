@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "skills": 314,
-    "withTriggers": 34
+    "skills": 315,
+    "withTriggers": 35
   },
   "generatedAt": "2026-10-30T00:01:34.569Z",
   "id": "skill-triggers@1",
@@ -10,7 +10,7 @@
     "id": "hand-seeded",
     "source": "manual-curation-pending-regeneration"
   },
-  "registryDigest": "6f213dc845937b4093bc018d041b25b538d88d78451b9d799ad614989b360ee4",
+  "registryDigest": "9768cbd36579754f3fc2f592e49cc37dde6891b6a8d42311ef462340df6b31b4",
   "schemaVersion": 1,
   "triggers": {
     "skill:agent-runtime-gateway-smoke-test": [
@@ -164,6 +164,13 @@
       "keyboard navigation react",
       "a11y lint errors"
     ],
+    "skill:game-studios": [
+      "set up a game studio workflow",
+      "install claude code game studios",
+      "game design document and sprints",
+      "playtest report for my game",
+      "prepare a game release"
+    ],
     "skill:git-workflow": [
       "merge vs rebase",
       "commit conventions",
@@ -305,5 +312,5 @@
       "before creating a pr"
     ]
   },
-  "triggersDigest": "953728cb51ef7726f8a4969efecaec294d37772fcddf8544cd9ee45bff4945ee"
+  "triggersDigest": "2bb0a7560d2ff7ecf2b30ce25c751d64291003128b4d6eb13b2ccff842194d7f"
 }
