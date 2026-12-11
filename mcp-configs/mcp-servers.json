@@ -216,6 +216,11 @@
         "UNREAL_MCP_URL": "http://127.0.0.1:3000"
       },
       "description": "Unreal Engine 5.7 editor control through the UnrealClaude plugin (bridge: UE5 MCP Server by Natali Caggiano, https://github.com/Natfii/unrealclaude-mcp-bridge, MIT with attribution). The plugin HTTP port has no auth: keep it on localhost."
+    },
+    "craft-anything": {
+      "command": "craft-anything-cli",
+      "args": ["mcp"],
+      "description": "Evidence-first study of shipped software (binaries, APK, .NET, Electron/JS, WebAssembly, firmware, captures) by storytold/craft-anything (MIT OR Apache-2.0). Clean room by default; add --deep only when the user allows reading the target. Install: cargo install --path apps/craft-anything-cli"
     }
   },
   "_comments": {

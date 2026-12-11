@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "skills": 317,
-    "withTriggers": 37
+    "skills": 318,
+    "withTriggers": 38
   },
   "generatedAt": "2026-10-30T00:01:34.569Z",
   "id": "skill-triggers@1",
@@ -10,7 +10,7 @@
     "id": "hand-seeded",
     "source": "manual-curation-pending-regeneration"
   },
-  "registryDigest": "32c5abdbf778658f9dd79e4e8948b0f5b7b2759b0dc467a300f4d02dd2d23ff3",
+  "registryDigest": "2978df14bc8de7418daaa0d5cd810c3f01cc23745f000f4d219ba6dc1e9115ea",
   "schemaVersion": 1,
   "triggers": {
     "skill:agent-runtime-gateway-smoke-test": [
@@ -84,6 +84,14 @@
       "cache file processing",
       "content addressed cache",
       "sha256 hash cache"
+    ],
+    "skill:craft-anything": [
+      "how does this binary work",
+      "analyze this apk without the source",
+      "reverse engineer an electron app bundle",
+      "what hosts does this program contact",
+      "install craft-anything-cli",
+      "craft-anything mcp tools not found"
     ],
     "skill:database-migrations": [
       "zero downtime migration",
@@ -328,5 +336,5 @@
       "before creating a pr"
     ]
   },
-  "triggersDigest": "4caf867376675df3eea6100c035635783f8ad4567b6c81cbc4034b22219b1b5b"
+  "triggersDigest": "585851902b89b3808d9b902a6823e014f3d7783cc41a3f5bec96852a692d4c35"
 }
