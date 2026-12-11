@@ -1,7 +1,7 @@
 {
   "coverage": {
-    "skills": 314,
-    "withTriggers": 34
+    "skills": 318,
+    "withTriggers": 38
   },
   "generatedAt": "2026-10-30T00:01:34.569Z",
   "id": "skill-triggers@1",
@@ -10,7 +10,7 @@
     "id": "hand-seeded",
     "source": "manual-curation-pending-regeneration"
   },
-  "registryDigest": "6f213dc845937b4093bc018d041b25b538d88d78451b9d799ad614989b360ee4",
+  "registryDigest": "2978df14bc8de7418daaa0d5cd810c3f01cc23745f000f4d219ba6dc1e9115ea",
   "schemaVersion": 1,
   "triggers": {
     "skill:agent-runtime-gateway-smoke-test": [
@@ -84,6 +84,14 @@
       "cache file processing",
       "content addressed cache",
       "sha256 hash cache"
+    ],
+    "skill:craft-anything": [
+      "how does this binary work",
+      "analyze this apk without the source",
+      "reverse engineer an electron app bundle",
+      "what hosts does this program contact",
+      "install craft-anything-cli",
+      "craft-anything mcp tools not found"
     ],
     "skill:database-migrations": [
       "zero downtime migration",
@@ -164,6 +172,13 @@
       "keyboard navigation react",
       "a11y lint errors"
     ],
+    "skill:game-studios": [
+      "set up a game studio workflow",
+      "install claude code game studios",
+      "game design document and sprints",
+      "playtest report for my game",
+      "prepare a game release"
+    ],
     "skill:git-workflow": [
       "merge vs rebase",
       "commit conventions",
@@ -225,6 +240,14 @@
       "distributed lock",
       "redis rate limiting",
       "cache invalidation"
+    ],
+    "skill:reference-to-game": [
+      "make a playable game from this image",
+      "turn this concept art into a game",
+      "build a game from a video reference",
+      "match the art style of my reference in three.js",
+      "game from a sketch or mood board",
+      "keep the visual identity of the reference game art"
     ],
     "skill:regex-vs-llm-structured-text": [
       "parse invoice",
@@ -297,6 +320,14 @@
       "bounded concurrency mapper",
       "module boundary exports"
     ],
+    "skill:unreal-claude": [
+      "use claude inside unreal engine editor",
+      "install unrealclaude plugin",
+      "connect claude code to unreal engine via mcp",
+      "edit blueprints with claude",
+      "spawn actors in unreal from claude",
+      "unreal tools say not connected"
+    ],
     "skill:verification-loop": [
       "pre pr checks",
       "verification report",
@@ -305,5 +336,5 @@
       "before creating a pr"
     ]
   },
-  "triggersDigest": "953728cb51ef7726f8a4969efecaec294d37772fcddf8544cd9ee45bff4945ee"
+  "triggersDigest": "585851902b89b3808d9b902a6823e014f3d7783cc41a3f5bec96852a692d4c35"
 }
