@@ -236,6 +236,18 @@ async function inertChild(runner, source, args = [], limits = FIXTURE_LIMITS) {
   });
 }
 
+// A killed orphan stays a zombie until PID 1 reaps it. Container inits that
+// never reap (some sandboxes) leave it in state Z: it has exited and holds no
+// pipes, so count it as gone.
+function isZombie(pid) {
+  try {
+    const stat = fs.readFileSync(`/proc/${pid}/stat`, 'utf8');
+    return stat.slice(stat.lastIndexOf(')') + 2, stat.lastIndexOf(')') + 3) === 'Z';
+  } catch {
+    return false;
+  }
+}
+
 async function assertGone(pid) {
   assert.ok(Number.isInteger(pid) && pid > 0, 'fixture must identify its owned process');
   for (let attempt = 0; attempt < 25; attempt++) {
@@ -243,6 +255,7 @@ async function assertGone(pid) {
       if (error.code === 'ESRCH') return;
       throw error;
     }
+    if (isZombie(pid)) return;
     await new Promise(resolve => setTimeout(resolve, 20));
   }
   assert.fail(`owned fixture process ${pid} survived cleanup`);
